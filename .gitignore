@@ -1,0 +1,13 @@
+pycache/
+*.py[cod]
+*$py.class
+.venv/
+.ipynb_checkpoints/
+/.ipynb_checkpoints/
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
